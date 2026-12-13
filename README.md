@@ -1,0 +1,1 @@
+# unplanned-obsolescence-scripts
